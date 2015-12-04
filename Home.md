@@ -1,27 +1,24 @@
-**Social Recommender** is an application that has been set to recommend certain people, events, books, music, institutes based on a social network that the user has to connect to. The social network used is Facebook.
-What is great in this app is that the user can receive random recommendations even thought he registered for the first time. 
+**Social Recommender** is an application that recommends certain people, events, books, music, educational institutes using a FOAF graph built from a social network that the user connects to. For now, it only works with Facebook.
+What is great in this app is that the user can receive random recommendations based on his graph right after registration. 
 
-The recommendations are based on information acquired from Facebook profile, and includes the information from user's friends, and friends of friends. 
+The recommendations are based on information acquired from Facebook profile and include the information from user's friends. 
 
 The results will be displayed as a list of potential interests. 
-Users have the possibility to create his own favourite list of results,list that will be saved in user's profile. Apart from this applicability, as an improvement of the random and on request recommendations, the user can also select the most unliked results. In this way, the results are based on more search criteria that lead to a more acurate understanding of users interests.
+Users have the possibility to create their own favourite lists of results, lists that will be saved in user's profile. Apart from this applicability, as an improvement of the random/on request recommendations, the user can also select liked/disliked results. In this way, the results are based on more search criteria that lead to a more acurate understanding of users interests.
 
-Results are displayed in Homepage, containing:
-name of the results
-description
-others, according to the selected criteria or according to the recommendations(random or requested).
+Results are displayed in Homepage, containing the name of the results and other information, according to the type of result.
 
 The constraints of the number of items displayed are:
-minimum number of results: 5
-maximum number of results: 50
-default: 10
+* minimum number of results: 5
+* maximum number of results: 50
+* default: 10
 
 Resources that will be used to get better results are:
 * _Dbpedia_ is a crowd-sourced community effort to extract structured information from Wikipedia and make this information available on the Web.
 * _Geonames.org_ - the geographical database covers all countries and contains over eight million place names that are available for download free of charge.
 * _Linked Data_ is about using the Web to connect related data that wasn't previously linked, or using the Web to lower the barriers to linking data currently linked using other methods. More specifically, Wikipedia defines Linked Data as "a term used to describe a recommended best practice for exposing, sharing, and connecting pieces of data, information, and knowledge on the Semantic Web using URIs and RDF.
 * _Schema.org_ is a collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond.
-* _Freebase_ was a large collaborative knowledge base consisting of data composed mainly by its community members.
+* _Freebase_ is a large collaborative knowledge base consisting of data composed mainly by its community members.
 * _BabelNet_ is a multilingual lexicalized semantic network and ontology.
 * _Wikidata_ is a collaboratively edited knowledge base.
 
