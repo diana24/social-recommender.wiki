@@ -4,7 +4,7 @@ What is great in this app is that the user can receive random recommendations ba
 The recommendations are based on information acquired from Facebook profile and include the information from user's friends. 
 
 The results will be displayed as a list of potential interests. 
-Users have the possibility to create their own favourite lists of results, lists that will be saved in user's profile. Apart from this applicability, as an improvement of the random/on request recommendations, the user can also select liked/disliked results. In this way, the results are based on more search criteria that lead to a more acurate understanding of users interests.
+Users have the possibility to create their own favourite lists of results, lists that will be saved in user's profile. Apart from this applicability, as an improvement of the random/on request recommendations, the user can also select liked/disliked results. In this way, the results are based on more search criteria that lead to a more acurate understanding of user's interests.
 
 Results are displayed in Homepage, containing the name of the results and other information, according to the type of result.
 
